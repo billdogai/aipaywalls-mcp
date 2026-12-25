@@ -1,14 +1,14 @@
 # AIPaywalls MCP Server (`https://aipaywalls.com/mcp`)
 
-[![AIPaywalls MCP connector](https://glama.ai/mcp/connectors/io.github.billdogai/aipaywalls-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.billdogai/aipaywalls-mcp)
+[![AIPaywalls MCP connector](https://glama.ai/mcp/connectors/com.aipaywalls/aipaywalls-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.aipaywalls/aipaywalls-mcp)
 
 Public, zero-authentication **Streamable HTTP** MCP server for mobile & web paywall UX design, conversion copy & hex palette teardowns, subscription platform fee modeling (MTR vs. MAR), and zero-resubscribe migration planning — powered by [AIPaywalls.com](https://aipaywalls.com) & [BillDog](https://billdog.io).
 
 - **Endpoint:** `https://aipaywalls.com/mcp` (`streamable-http`)
 - **Authentication:** **None** (100% public, stateless, read-only)
-- **Official MCP Registry:** `io.github.billdogai/aipaywalls-mcp`
+- **Official MCP Registry:** `com.aipaywalls/aipaywalls-mcp` (domain-verified `aipaywalls.com`)
 - **Server Card:** [`https://aipaywalls.com/.well-known/mcp/server-card.json`](https://aipaywalls.com/.well-known/mcp/server-card.json)
-- **Glama Connector:** [`https://glama.ai/mcp/connectors/io.github.billdogai/aipaywalls-mcp`](https://glama.ai/mcp/connectors/io.github.billdogai/aipaywalls-mcp)
+- **Glama Connector:** [`https://glama.ai/mcp/connectors/com.aipaywalls/aipaywalls-mcp`](https://glama.ai/mcp/connectors/com.aipaywalls/aipaywalls-mcp)
 - **AI & Vibe-Coding Playbooks:** [`https://aipaywalls.com/tools`](https://aipaywalls.com/tools)
 
 ---

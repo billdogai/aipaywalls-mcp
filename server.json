@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.billdogai/aipaywalls-mcp",
+  "name": "com.aipaywalls/aipaywalls-mcp",
   "title": "AIPaywalls",
   "description": "427+ mobile & web paywall templates, UX copy/palettes & subscription platform fee/migration tools.",
   "version": "1.0.0",
