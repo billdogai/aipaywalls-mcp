@@ -1,9 +1,12 @@
 {
   "name": "aipaywalls",
+  "displayName": "AIPaywalls.com",
   "version": "1.0.0",
   "description": "Search 427+ editable mobile & web paywall templates, extract conversion copy & hex palettes, compare subscription platform fees (MTR vs MAR), and plan zero-resubscribe migrations (no auth required).",
   "author": {
-    "name": "BillDog"
+    "name": "BillDog",
+    "email": "sdks@billdog.io",
+    "url": "https://aipaywalls.com"
   },
   "homepage": "https://aipaywalls.com/tools",
   "repository": "https://github.com/billdogai/aipaywalls-mcp",
@@ -23,7 +26,7 @@
     "stripe",
     "mcp"
   ],
-  "logo": "assets/logo.png",
+  "logo": "https://raw.githubusercontent.com/billdogai/aipaywalls-mcp/main/assets/icon.png",
   "mcpServers": {
     "aipaywalls": {
       "url": "https://aipaywalls.com/mcp"
