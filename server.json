@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.billdogai/aipaywalls-mcp",
+  "title": "AIPaywalls",
+  "description": "427+ mobile & web paywall templates, UX copy/palettes & subscription platform fee/migration tools.",
+  "version": "1.0.0",
+  "websiteUrl": "https://aipaywalls.com/tools",
+  "repository": {
+    "url": "https://github.com/billdogai/aipaywalls-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/billdogai/aipaywalls-mcp/main/assets/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://aipaywalls.com/mcp"
+    }
+  ]
+}

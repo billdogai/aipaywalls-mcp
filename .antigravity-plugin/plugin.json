@@ -1,0 +1,37 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "aipaywalls",
+  "displayName": "AIPaywalls",
+  "version": "1.0.0",
+  "description": "Search 427+ native mobile & web paywall templates, extract conversion copy & hex palettes, compare subscription platform fees (MTR vs MAR), and plan zero-resubscribe migrations (no account required).",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Recommend 4 high-converting paywall templates for an AI fitness iOS app using a 7-day free trial",
+    "Estimate monthly subscription platform fees across all major vendors at $50,000 MTR",
+    "Extract the headline, benefit bullets, CTA copy, and hex color palette from videoleap-ai-video-editor"
+  ],
+  "author": {
+    "name": "BillDog",
+    "url": "https://aipaywalls.com"
+  },
+  "homepage": "https://aipaywalls.com/tools",
+  "repository": "https://github.com/billdogai/aipaywalls-mcp",
+  "license": "MIT",
+  "keywords": [
+    "paywalls",
+    "paywall-templates",
+    "subscriptions",
+    "in-app-purchase",
+    "mobile-ux",
+    "swiftui",
+    "jetpack-compose",
+    "react-native",
+    "expo",
+    "flutter",
+    "storekit",
+    "google-play-billing",
+    "stripe",
+    "monetization",
+    "mcp"
+  ]
+}

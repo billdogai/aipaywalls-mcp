@@ -1,0 +1,16 @@
+# Smithery configuration — https://smithery.ai/docs
+#
+# AIPaywalls is a public, zero-auth Streamable HTTP MCP server at https://aipaywalls.com/mcp.
+# Clients supporting Streamable HTTP connect directly to https://aipaywalls.com/mcp with no key.
+# For stdio-only clients, this config bridges stdio to the hosted server via mcp-remote.
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties: {}
+  commandFunction: |-
+    () => ({
+      command: 'npx',
+      args: ['-y', 'mcp-remote', 'https://aipaywalls.com/mcp'],
+    })
+  exampleConfig: {}

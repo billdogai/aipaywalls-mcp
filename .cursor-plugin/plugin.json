@@ -1,0 +1,32 @@
+{
+  "name": "aipaywalls",
+  "version": "1.0.0",
+  "description": "Search 427+ editable mobile & web paywall templates, extract conversion copy & hex palettes, compare subscription platform fees (MTR vs MAR), and plan zero-resubscribe migrations (no auth required).",
+  "author": {
+    "name": "BillDog"
+  },
+  "homepage": "https://aipaywalls.com/tools",
+  "repository": "https://github.com/billdogai/aipaywalls-mcp",
+  "license": "MIT",
+  "keywords": [
+    "paywalls",
+    "paywall-templates",
+    "subscriptions",
+    "in-app-purchase",
+    "swiftui",
+    "jetpack-compose",
+    "react-native",
+    "expo",
+    "flutter",
+    "storekit",
+    "google-play-billing",
+    "stripe",
+    "mcp"
+  ],
+  "logo": "assets/logo.png",
+  "mcpServers": {
+    "aipaywalls": {
+      "url": "https://aipaywalls.com/mcp"
+    }
+  }
+}

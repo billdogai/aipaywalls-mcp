@@ -1,0 +1,10 @@
+{
+  "name": "aipaywalls",
+  "version": "1.0.0",
+  "description": "Public read-only MCP server for searching 427+ native SwiftUI, Jetpack Compose & WebView paywall templates, extracting conversion copy & hex palettes, estimating MTR vs MAR subscription platform fees, and planning zero-resubscribe migrations.",
+  "mcpServers": {
+    "aipaywalls": {
+      "httpUrl": "https://aipaywalls.com/mcp"
+    }
+  }
+}

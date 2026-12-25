@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aipaywalls",
+  "version": "1.0.0",
+  "description": "Public zero-auth MCP server for mobile & web paywall UX design and subscription platform evaluation: search 427+ editable SwiftUI, Jetpack Compose & WebView paywall templates, extract headline/CTA formulas and hex palettes, run deterministic MTR vs MAR fee comparisons, and generate zero-resubscribe migration checklists.",
+  "author": {
+    "name": "BillDog",
+    "url": "https://aipaywalls.com"
+  },
+  "homepage": "https://aipaywalls.com/tools",
+  "repository": "https://github.com/billdogai/aipaywalls-mcp",
+  "license": "MIT",
+  "keywords": [
+    "paywalls",
+    "paywall-templates",
+    "subscriptions",
+    "in-app-purchase",
+    "swiftui",
+    "jetpack-compose",
+    "react-native",
+    "expo",
+    "flutter",
+    "storekit",
+    "google-play-billing",
+    "stripe",
+    "mcp"
+  ]
+}
